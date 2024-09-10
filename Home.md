@@ -8,6 +8,6 @@
 
 ### here can you find everything about the rules of the repository.
 
-[Code Conventions]() | [Branch Rules]() | [To-Do-List]()
+[Code Conventions](https://github.com/merlijn1411/TowerDefenseTemplate/wiki/Code-Convention) | [Branch Rules]() | [To-Do-List]()
 | --- | --- | --- |
 
