@@ -5,5 +5,6 @@
 - [ ] Splash poison
 - [ ] Summoning Perk
 - [ ] Random proejctiles for wizard.
+- [ ] Enemies walking more generic 
 ### Bugs to fix:
 - [ ] Fix fireBall projectille
