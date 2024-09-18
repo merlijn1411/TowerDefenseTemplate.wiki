@@ -6,5 +6,6 @@
 - [ ] Summoning Perk
 - [ ] Random proejctiles for wizard.
 - [ ] Enemies walking more generic 
+- [ ] More Difficulty
 ### Bugs to fix:
 - [ ] Fix fireBall projectille
