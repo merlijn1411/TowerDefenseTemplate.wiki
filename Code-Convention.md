@@ -26,7 +26,7 @@ if the variable isn't called from another class or if you don't think you're gon
 
 private string _camelCase;
 
-public string pascalCase;
+public string PascalCase;
 ```
 -------
 ## Code Convention conditions:
